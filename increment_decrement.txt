@@ -1,0 +1,14 @@
+# Increment value of counter by 1
+incr counter
+
+# Decrement value of counter by 1
+decr counter
+
+# Get the current value of counter
+get counter
+
+# Increment value of counter by a specific amount
+incrby counter 5
+
+# Decrement value of counter by a specific amount
+decrby counter 3

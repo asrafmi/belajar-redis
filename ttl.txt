@@ -1,0 +1,19 @@
+# Set expiration for a key
+expire joko 5
+
+# Check the time to live for a key
+ttl joko
+
+get joko
+
+# Set a string value with expiration
+setex joko 10 "Jokowi Dodo"
+
+ttl joko
+
+get joko
+
+# Check the time to live for a key after some time
+# Wait a few seconds and then check the TTL again
+ttl joko
+

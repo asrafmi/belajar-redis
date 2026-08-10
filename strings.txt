@@ -1,0 +1,22 @@
+# Set a string value
+set test "hello world"
+
+# Get the string value
+get test
+
+# Check if the key exists
+exists test
+
+# Append to the string value
+append test "!"
+
+# Get all keys
+keys *
+
+# Get keys matching a pattern
+keys test*
+
+# Delete the key
+del test
+
+get test

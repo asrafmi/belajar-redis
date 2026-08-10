@@ -1,0 +1,5 @@
+# Flush all keys from the current database
+flushdb
+
+# Flush all keys from all databases
+flushall
