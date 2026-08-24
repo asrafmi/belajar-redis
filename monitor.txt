@@ -1,0 +1,8 @@
+# Monitor Redis commands
+monitor
+
+# Open new terminal and run the following commands to see the output of the monitor command
+set presiden-ke-1 "Soekarno"
+set presiden-ke-2 "Soeharto"
+get presiden-ke-1
+get presiden-ke-2
