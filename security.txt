@@ -1,0 +1,22 @@
+# In redis conf, whitelist the IP address of your server to allow access to the security.txt file. For example, if your server's IP address is 192.168.1.100, add the following line to your redis.conf file:
+bind 192.168.1.100
+
+# this must enable the protected mode in redis.conf file, so that only the whitelisted IP address can access. You can do this by adding the following line to your redis.conf file:
+protected-mode yes
+
+# Then, restart the Redis server to apply the changes
+
+# You also can add ACL rules to restrict access to the security.txt file. For example, you can create a new user with read-only access to the security.txt file by adding the following lines to your redis.conf file:
+user default on +@connection
+user asraf on +@all ~* >asraf123
+
+# +@all means that the user has access to all commands, while ~* means that the user has access to all keys. You can modify these rules to suit your needs.
+# if u want custom the user commands, you can use the following syntax:
+# user <username> on +<command1> +<command2> ~<keypattern> >password
+# example:
+# user asraf on +get +set ~* >asraf123
+
+# if u want custom the user access to specific keys, you can use the following syntax:
+# user <username> on +<command1> +<command2> ~<keypattern> >password
+# example:
+# user asraf on +get +set ~presiden-* >asraf123

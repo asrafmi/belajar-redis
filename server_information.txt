@@ -1,0 +1,17 @@
+# Get server information
+info
+
+# Get configuration information
+config get *
+
+config get databases
+
+
+# Get Client list
+client list
+
+# On client side, you can get the client id by running the following command:
+client id
+
+# Kill a client connection
+client kill <ip:port>
