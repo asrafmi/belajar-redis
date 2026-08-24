@@ -1,0 +1,22 @@
+# Start transaction
+multi
+
+# Add commands to be executed in the transaction
+set presiden-1 "Soekarno"
+set presiden-2 "Soeharto"
+set presiden-3 "Habibie"
+
+# Execute the transaction
+exec
+
+# Start transaction
+multi
+
+# Add commands to be executed in the transaction
+set presiden-4 "Gus Dur"
+set presiden-5 "Megawati"
+set presiden-6 "SBY"
+
+# Discard the transaction
+discard
+

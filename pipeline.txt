@@ -1,0 +1,6 @@
+set presiden-ke-1 "Soekarno"
+set presiden-ke-2 "Soeharto"
+set presiden-ke-3 "Bacharuddin Jusuf Habibie"
+set presiden-ke-4 "Megawati Soekarnoputri"
+set presiden-ke-5 "Susilo Bambang Yudhoyono"
+set presiden-ke-6 "Joko Widodo"
